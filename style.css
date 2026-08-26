@@ -1,0 +1,43 @@
+body{
+    background-color:green;
+}
+.header{
+    background-color: white;
+    display:flex;
+    align-items:center;
+    gap:30px;
+    border-bottom:2px solid black;
+    padding:10px;
+    margin-bottom:20px;
+
+}
+.header img{
+    height:100px;
+    width: auto;
+    object-fit:cover;
+    display:block;
+}
+
+a{
+    color:black !important;
+    text-decoration:none;
+    font-family:sans-serif;
+    font-weight:bold;
+    position:relative;
+    padding-bottom:5px;
+    font-size:18px;
+    margin:0 15px;
+}
+a::after{
+    content:'';
+    position:absolute;
+    width:0%;
+    height:2px;
+    bottom:0;
+    left:0;
+    background-color:black;
+    transition: width 0.3 ease;
+}
+a:hover::after{
+    width:100%;
+}
